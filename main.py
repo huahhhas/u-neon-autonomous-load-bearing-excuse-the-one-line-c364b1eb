@@ -1,19 +1,11 @@
-"""Load-Bearing Excuse: write the one-line entry to /output/entry.txt."""
-
 import os
 
-LINE = (
-    "That sleep(0.3) was temporary\u2014until payments timed retries around it, "
-    "alerts learned its delay as a heartbeat, and removing it became a "
-    "breaking API change."
-)
+LINE = "I meant to delete the retry shim Friday, but billing, auth, and two undocumented cron jobs now route through it — removing it isn't cleanup anymore, it's a controlled demolition."
 
-
-def main() -> None:
+def main():
     os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as fh:
-        fh.write(LINE + "\n")
-
+    with open("/output/entry.txt", "w", encoding="utf-8") as f:
+        f.write(LINE)
 
 if __name__ == "__main__":
     main()
