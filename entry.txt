@@ -1,0 +1,1 @@
+I meant to delete the retry shim Friday, but billing, auth, and two undocumented cron jobs now route through it — removing it isn't cleanup anymore, it's a controlled demolition.
